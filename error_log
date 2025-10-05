@@ -1,0 +1,24 @@
+[16-Jan-2025 13:55:55 UTC] PHP Warning:  include(header.php): failed to open stream: No such file or directory in /home/k7nrcowmwbaf/public_html/404.php on line 10
+[16-Jan-2025 13:55:55 UTC] PHP Warning:  include(): Failed opening 'header.php' for inclusion (include_path='.:/opt/alt/php74/usr/share/pear') in /home/k7nrcowmwbaf/public_html/404.php on line 10
+[16-Jan-2025 13:55:55 UTC] PHP Warning:  include(footer.php): failed to open stream: No such file or directory in /home/k7nrcowmwbaf/public_html/404.php on line 21
+[16-Jan-2025 13:55:55 UTC] PHP Warning:  include(): Failed opening 'footer.php' for inclusion (include_path='.:/opt/alt/php74/usr/share/pear') in /home/k7nrcowmwbaf/public_html/404.php on line 21
+[16-Jan-2025 13:56:03 UTC] PHP Warning:  include(header.php): failed to open stream: No such file or directory in /home/k7nrcowmwbaf/public_html/404.php on line 10
+[16-Jan-2025 13:56:03 UTC] PHP Warning:  include(): Failed opening 'header.php' for inclusion (include_path='.:/opt/alt/php74/usr/share/pear') in /home/k7nrcowmwbaf/public_html/404.php on line 10
+[16-Jan-2025 13:56:03 UTC] PHP Warning:  include(footer.php): failed to open stream: No such file or directory in /home/k7nrcowmwbaf/public_html/404.php on line 21
+[16-Jan-2025 13:56:03 UTC] PHP Warning:  include(): Failed opening 'footer.php' for inclusion (include_path='.:/opt/alt/php74/usr/share/pear') in /home/k7nrcowmwbaf/public_html/404.php on line 21
+[16-Jan-2025 13:58:40 UTC] PHP Warning:  include(header.php): failed to open stream: No such file or directory in /home/k7nrcowmwbaf/public_html/404.php on line 10
+[16-Jan-2025 13:58:40 UTC] PHP Warning:  include(): Failed opening 'header.php' for inclusion (include_path='.:/opt/alt/php74/usr/share/pear') in /home/k7nrcowmwbaf/public_html/404.php on line 10
+[16-Jan-2025 13:58:40 UTC] PHP Warning:  include(footer.php): failed to open stream: No such file or directory in /home/k7nrcowmwbaf/public_html/404.php on line 21
+[16-Jan-2025 13:58:40 UTC] PHP Warning:  include(): Failed opening 'footer.php' for inclusion (include_path='.:/opt/alt/php74/usr/share/pear') in /home/k7nrcowmwbaf/public_html/404.php on line 21
+[16-Jan-2025 14:05:20 UTC] PHP Warning:  include(header.php): failed to open stream: No such file or directory in /home/k7nrcowmwbaf/public_html/404.php on line 10
+[16-Jan-2025 14:05:20 UTC] PHP Warning:  include(): Failed opening 'header.php' for inclusion (include_path='.:/opt/alt/php74/usr/share/pear') in /home/k7nrcowmwbaf/public_html/404.php on line 10
+[16-Jan-2025 14:05:20 UTC] PHP Warning:  include(footer.php): failed to open stream: No such file or directory in /home/k7nrcowmwbaf/public_html/404.php on line 21
+[16-Jan-2025 14:05:20 UTC] PHP Warning:  include(): Failed opening 'footer.php' for inclusion (include_path='.:/opt/alt/php74/usr/share/pear') in /home/k7nrcowmwbaf/public_html/404.php on line 21
+[02-Feb-2025 05:23:36 UTC] PHP Warning:  include(header.php): failed to open stream: No such file or directory in /home/k7nrcowmwbaf/public_html/404.php on line 10
+[02-Feb-2025 05:23:36 UTC] PHP Warning:  include(): Failed opening 'header.php' for inclusion (include_path='.:/opt/alt/php74/usr/share/pear') in /home/k7nrcowmwbaf/public_html/404.php on line 10
+[02-Feb-2025 05:23:36 UTC] PHP Warning:  include(footer.php): failed to open stream: No such file or directory in /home/k7nrcowmwbaf/public_html/404.php on line 21
+[02-Feb-2025 05:23:36 UTC] PHP Warning:  include(): Failed opening 'footer.php' for inclusion (include_path='.:/opt/alt/php74/usr/share/pear') in /home/k7nrcowmwbaf/public_html/404.php on line 21
+[02-Feb-2025 05:24:25 UTC] PHP Warning:  include(header.php): failed to open stream: No such file or directory in /home/k7nrcowmwbaf/public_html/404.php on line 10
+[02-Feb-2025 05:24:25 UTC] PHP Warning:  include(): Failed opening 'header.php' for inclusion (include_path='.:/opt/alt/php74/usr/share/pear') in /home/k7nrcowmwbaf/public_html/404.php on line 10
+[02-Feb-2025 05:24:25 UTC] PHP Warning:  include(footer.php): failed to open stream: No such file or directory in /home/k7nrcowmwbaf/public_html/404.php on line 21
+[02-Feb-2025 05:24:25 UTC] PHP Warning:  include(): Failed opening 'footer.php' for inclusion (include_path='.:/opt/alt/php74/usr/share/pear') in /home/k7nrcowmwbaf/public_html/404.php on line 21
